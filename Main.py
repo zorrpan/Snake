@@ -76,23 +76,20 @@ while running:
                 new_fruit_x, new_fruit_y = fruit_validity_checker()
                 fruit.x = new_fruit_x
                 fruit.y = new_fruit_y
-
+            
+            if event.key == pygame.K_LEFT and x != speed:
+                x = -speed
+                y = 0
+            elif event.key == pygame.K_RIGHT and x != -speed:
+                x = speed
+                y = 0
+            elif event.key == pygame.K_UP and y != speed:
+                x = 0
+                y = -speed
+            elif event.key == pygame.K_DOWN and y != -speed:
+                x = 0
+                y = speed
     pygame.draw.rect(screen, "white", fruit)
-
-    # Snake controls
-    keys = pygame.key.get_pressed()
-    if keys[pygame.K_LEFT] and x != speed:
-        x = -speed
-        y = 0
-    if keys[pygame.K_RIGHT] and x != -speed:
-        x = speed
-        y = 0
-    if keys[pygame.K_UP] and y != speed:
-        x = 0
-        y = -speed
-    if keys[pygame.K_DOWN] and y != -speed:
-        x = 0
-        y = speed
 
     if game_over:
         for snake_part in snake:
