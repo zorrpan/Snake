@@ -1,7 +1,7 @@
 
 Simple Snake game built using Python and Pygame
 
-    Features:
+* Features:
 
 - Grid based movement
 - Fruit spawning
@@ -11,14 +11,14 @@ Simple Snake game built using Python and Pygame
 - Adjustable game window and grid size
 
 
-    Requirements:
+* Requirements:
 
 - Python 3
 - Pygame
 
 
 
-    Installation:
+* Installation:
 
 Install Pygame:
     Pip install pygame
@@ -31,14 +31,14 @@ Run the game:
 
 
 
-    Controls:
+* Controls:
 
 Key         Action
 Arrow keys: Move the snake
 R:          Restart the game
 
 
-    Configuration
+* Configuration
 
 You can customize the game by changing these variables at the beginning of snake.py:
     grid_size = 30
