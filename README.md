@@ -44,7 +44,7 @@ R:          Restart the game
 # Configuration
 
 You can customize the game by changing these variables at the beginning of snake.py:
-```
+```python
 - grid_size = 30
 - width = 300
 - height = 300
