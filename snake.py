@@ -76,7 +76,7 @@ while running:
                 new_fruit_x, new_fruit_y = fruit_validity_checker()
                 fruit.x = new_fruit_x
                 fruit.y = new_fruit_y
-            
+
             if event.key == pygame.K_LEFT and x != speed:
                 x = -speed
                 y = 0
@@ -106,7 +106,6 @@ while running:
         if 0 <= new_x < width and 0 <= new_y < height:
 
             snake.insert(0, pygame.Rect(new_x, new_y, grid_size, grid_size))
- 
 
             if new_x == fruit.x and new_y == fruit.y:
                 if collision_detect():
@@ -121,7 +120,7 @@ while running:
                 snake.pop()
                 if collision_detect():
                     game_over = True
-                    
+    
         else:
             game_over = True
 

@@ -21,14 +21,17 @@ Simple Snake game built using Python and Pygame
 # Installation:
 
 Install Pygame:
-    Pip install pygame
-
+```bash
+Pip install pygame
+```
 Clone the repository:
-    git clone https://github.com/zorrpan/Snake
-
+```bash
+git clone https://github.com/zorrpan/Snake
+```
 Run the game:
-    python snake.py
-
+```bash
+python snake.py
+```
 
 
 # Controls:
@@ -41,6 +44,8 @@ R:          Restart the game
 # Configuration
 
 You can customize the game by changing these variables at the beginning of snake.py:
+```
 - grid_size = 30
 - width = 300
 - height = 300
+```
